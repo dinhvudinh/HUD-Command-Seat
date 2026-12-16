@@ -1,0 +1,15 @@
+{
+	"id":"hud_command_seat",
+	"name":"HUD Command Seat",
+	"author":"ABCZYZ",
+	"version":"0.1.0",
+	"description":"A cockpit / bridge view at the bottom of the combat screen for whatever ship you fly: the pilot or bridge crew of its size class (male or female pilot after your captain), callouts for big charged weapons and the ship system, damage alerts with HUD shake and red alarms, and crew chatter on multi-crew bridges. Combat only: safe to add to or remove from a running save. Requires LazyLib.",
+	"gameVersion":"0.98.5a-RC10",
+	"dependencies": [
+		{
+			"id": "lw_lazylib",
+			"name": "LazyLib"
+		}
+	],
+	"jars":["jars/HudCommandSeat.jar"]
+}
