@@ -1,0 +1,8 @@
+file,seat,role,x,y,notes
+destroyer_cockpit_grey_01.png,destroyer_grey_01_left,PILOT,88,129,"left seat, both hands on the flight sticks: the pilot at the helm"
+destroyer_cockpit_grey_01.png,destroyer_grey_01_right,COPILOT,210,128,"right seat, hand on the center console: co-pilot, runs weapons, flux and sensors"
+cruiser_bridge_grey_01.png,bridge_grey_01_front_left,WEAPONS,255,162,"front left station: fire control"
+cruiser_bridge_grey_01.png,bridge_grey_01_front_centre,HELM,368,160,"center seat with the throttle, right behind the main screen: helmsman"
+cruiser_bridge_grey_01.png,bridge_grey_01_front_right,ENGINEER,480,165,"front right station: engines, flux, shields, damage control"
+cruiser_bridge_grey_01.png,bridge_grey_01_back_left,SENSORS,230,252,"back left, at the radar console: sensors and comms"
+cruiser_bridge_grey_01.png,bridge_grey_01_back_right,XO,548,268,"back right, raised platform, gold armor, own command console: executive officer (the player is the captain)"

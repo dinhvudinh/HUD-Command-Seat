@@ -1,0 +1,13 @@
+file,group,gender,align,notes
+frigate_cage_grey_01.png,frigate,any,center,"open frame cockpit; window gap in the middle is see-through; 400x400 frame, shoulders 105 px"
+frigate_canopy_red_01.png,frigate,any,center,"long red canopy; 400x400 frame, shoulders 105 px"
+frigate_topdown_black_01.png,frigate,male,center,"top-down back view, 3 screens; 400x400 frame, shoulders 105 px"
+frigate_topdown_blue_01.png,frigate,male,center,"top-down back view, 3 screens; 400x400 frame, shoulders 105 px"
+frigate_topdown_pink_01.png,frigate,female,center,"top-down back view, 3 screens; 400x400 frame, shoulders 105 px"
+frigate_topdown_red_01.png,frigate,male,center,"top-down back view, 3 screens; 400x400 frame, shoulders 105 px"
+frigate_topdown_silver_01.png,frigate,female,center,"top-down back view, 3 screens; 400x400 frame, shoulders 105 px"
+frigate_topdown_tan_01.png,frigate,female,center,"top-down back view, 3 screens; 400x400 frame, shoulders 105 px"
+mecha_console_grey_01.png,frigate|mecha,any,center,"narrow single-seat console; 400x400 frame, shoulders 105 px"
+mecha_pod_tan_01.png,frigate|mecha,any,center,"enclosed single-seat pod; 400x400 frame, shoulders 105 px"
+destroyer_cockpit_grey_01.png,destroyer,any,center,"2-seat cockpit; 300x200 frame, shoulders 52 px"
+cruiser_bridge_grey_01.png,cruiser|capital|carrier,any,right,"5-crew bridge; 740x422 frame, captain shoulders 52 px"

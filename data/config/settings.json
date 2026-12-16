@@ -1,0 +1,7 @@
+{
+	# the cockpit / bridge HUD runs in every battle
+	"plugins":{
+		"CommandSeatPlugin":"hudcommandseat.CommandSeatPlugin",
+	},
+	# pictures: data/config/hud_command_seat_images.csv (file, group, notes), files in graphics/hud_command_seat/
+}
