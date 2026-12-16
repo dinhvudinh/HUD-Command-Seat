@@ -6,6 +6,22 @@ system, reacts to damage, and on multi-crew bridges the crew talk to you.
 
 Requires **LazyLib**. Combat only, no campaign data: safe to add to or remove from a running save.
 
+**[Download HUD Command Seat 0.1.0](https://github.com/dinhvudinh/HUD-Command-Seat/releases/download/v0.1.0/HUD-Command-Seat-0.1.0.zip)** (all versions: [Releases](https://github.com/dinhvudinh/HUD-Command-Seat/releases))
+
+## Screenshots
+
+Frigate - a single pilot:
+
+![Frigate cockpit](screenshots/cockpit_frigate.jpg)
+
+Destroyer - pilot and co-pilot:
+
+![Destroyer cockpit](screenshots/cockpit_destroyer.jpg)
+
+Carrier (also cruisers and capital ships) - the five-crew bridge at the bottom right:
+
+![Carrier bridge](screenshots/bridge_carrier.jpg)
+
 ## Features
 
 - **Cockpit / bridge picture by ship class**
